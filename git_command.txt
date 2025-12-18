@@ -1,0 +1,15 @@
+git status
+  17 git add testing.py
+  20 git rm  --cache testing.py
+  21 git status
+  22 git add testing.py
+  23 git status
+  24 git commit -m "added"
+  25 git status
+  26 rm .\testing.py
+  27 git restore testing.py
+   35 git  remote -v
+  36 git branch
+  37 git push origin master
+  git remote add origin https://github.com/negiminakshi/github_for_devops.git
+git remote set-url origin https://pat@github.com/negiminakshi/github_for_devops.git 
