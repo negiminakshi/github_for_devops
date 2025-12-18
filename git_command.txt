@@ -13,3 +13,4 @@ git status
   37 git push origin master
   git remote add origin https://github.com/negiminakshi/github_for_devops.git
 git remote set-url origin https://pat@github.com/negiminakshi/github_for_devops.git 
+some new changes
